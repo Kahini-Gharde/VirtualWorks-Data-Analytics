@@ -31,3 +31,6 @@ Identifying regions with high customer demand but low seller presence, to find t
 
 ## Tools
 Python, Pandas, Folium, Matplotlib, Seaborn, Google Colab
+
+Maps can be viewed by opening the HTML files after download, or in the Colab notebook
+
